@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "foxcite-sdk"
+version = "1.0.0"
+description = "Official Python SDK for Foxcite AVS and AEO Monitoring platform"
+readme = "README.md"
+requires-python = ">=3.8"
+authors = [
+  {name = "Foxcite"}
+]
+license = {text = "MIT"}
+urls = {Homepage = "https://github.com/foxciteai", Repository = "https://github.com/foxciteai"}
+dependencies = [
+    "requests>=2.25.0",
+    "pydantic>=2.0.0",
+    "httpx>=0.20.0"
+]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
