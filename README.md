@@ -3,7 +3,7 @@
 [![PyPI version](https://badge.fury.io/py/foxcite-sdk.svg)](https://badge.fury.io/py/foxcite-sdk)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 
-The official Python client library for the [Foxcite](https://foxcite.com) API. Foxcite is an Answer Engine Optimization (AEO) and AI visibility monitoring platform that helps modern agencies and brands track their presence across major LLMs (ChatGPT, Claude, Gemini, Grok, and Perplexity).
+The official Python client library for the [Foxcite](https://foxcite.com) API. Foxcite is an Answer Engine Optimization (AEO) and [ai search visibility tool](https://foxcite.com) that helps modern agencies and brands track their presence across major LLMs (ChatGPT, Claude, Gemini, Grok, and Perplexity).
 
 ## Features
 
