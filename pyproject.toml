@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "foxcite-sdk"
-version = "1.0.3"
+version = "1.1.0"
 description = "Official Python SDK for Foxcite AVS and AEO Monitoring platform"
 readme = "README.md"
 requires-python = ">=3.8"
