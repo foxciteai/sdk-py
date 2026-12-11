@@ -180,8 +180,9 @@ class BrandsResource:
         data = self.client.request("PATCH", f"/brands/{brand_id}", json=payload)
         return models.Brand(**data)
 
-    def delete(self, brand_id: str) -> Dict[str, str]:
-        return self.client.request("DELETE", f"/brands/{brand_id}")
+    def delete(self, brand_id: str, dry_run: bool = False) -> Dict[str, Any]:
+        """Permanently delete a brand you own and free its plan slot. dry_run=True only reports what would go."""
+        return self.client.request("DELETE", f"/brands/{brand_id}", params={"dry_run": "true"} if dry_run else None)
 
     def update_settings(self, brand_id: str, weekly_scan_enabled: bool, target_llms: str, daily_scan_enabled: Optional[bool] = False, gsc_property: Optional[str] = None, gsc_verified: Optional[bool] = False) -> models.Brand:
         payload = {
@@ -436,8 +437,9 @@ class AsyncBrandsResource:
         data = await self.client.request("PATCH", f"/brands/{brand_id}", json=payload)
         return models.Brand(**data)
 
-    async def delete(self, brand_id: str) -> Dict[str, str]:
-        return await self.client.request("DELETE", f"/brands/{brand_id}")
+    async def delete(self, brand_id: str, dry_run: bool = False) -> Dict[str, Any]:
+        """Permanently delete a brand you own and free its plan slot. dry_run=True only reports what would go."""
+        return await self.client.request("DELETE", f"/brands/{brand_id}", params={"dry_run": "true"} if dry_run else None)
 
     async def update_settings(self, brand_id: str, weekly_scan_enabled: bool, target_llms: str, daily_scan_enabled: Optional[bool] = False, gsc_property: Optional[str] = None, gsc_verified: Optional[bool] = False) -> models.Brand:
         payload = {
